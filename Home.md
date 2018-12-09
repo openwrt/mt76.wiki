@@ -1,4 +1,4 @@
-The MT76 driver collection is the collection of open source drivers for the MediaTek MT76 series of Wi-Fi chips.
+The MT76 driver collection is the collection of open source drivers for the MediaTek MT76 series of Wi-Fi chips based on the Linux [mac80211 framework](https://wireless.wiki.kernel.org/en/developers/Documentation/mac80211).
 
 The MT76 package in OpenWRT is a meta-package that will install all of the kernel modules needed for a MT76 based system.  Individual kernel modules may be selected a la carte.
 
